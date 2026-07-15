@@ -290,15 +290,23 @@
             </div>
 
             <div class="contact-form">
-                <form id="portfolioContactForm">
-                    <input type="text" id="senderName" placeholder="Your Full Name" required>
-                    <input type="text" id="msgSubject" placeholder="Course Topic Interest" required>
-                    <textarea id="senderMessage" rows="5"
-                        placeholder="Outline your mathematical objectives or structural program inquiries..."
-                        required></textarea>
-                    <button type="submit" class="btn btn-primary">Send Email</button>
-                </form>
-            </div>
+     
+             <form action="https://formspree.io/f/xjgnklpk" method="POST" id="portfolioContactForm">
+        
+             <!-- Added name="Name" -->
+             <input type="text" id="senderName" name="Name" placeholder="Your Full Name" required>
+        
+             <!-- Added name="Subject" -->
+             <input type="text" id="msgSubject" name="Subject" placeholder="Course Topic Interest" required>
+        
+             <!-- Added name="Message" -->
+             <textarea id="senderMessage" name="Message" rows="5"
+             placeholder="Outline your mathematical objectives or structural program inquiries..."
+             required></textarea>
+            
+             <button type="submit" class="btn btn-primary">Send Email</button>
+             </form>
+             </div>
         </div>
 
         <!-- Premium Website Conclusion Footer Framework -->
